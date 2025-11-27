@@ -1,5 +1,5 @@
 {
-  "name": "stadiamaps-mcp-server",
+  "name": "@iflow-mcp/stadiamaps-mcp-server-ts",
   "version": "0.1.0",
   "description": "",
   "type": "module",
